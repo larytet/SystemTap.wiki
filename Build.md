@@ -1,4 +1,5 @@
-     sudo apt-get install texinfo gettext elfutils libdw-dev libjson0 libjson0-dev libncurses-dev
+     sudo apt-get install texinfo gettext elfutils libdw-dev libncurses-dev
+     #  add libjson0 libjson0-dev if missing 
      git clone git://sourceware.org/git/systemtap.git
      # or https://sourceware.org/systemtap/ftp/releases/
      cd systemtap
