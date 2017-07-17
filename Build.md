@@ -10,5 +10,8 @@ Build SystemTap
      make install
 
 
-Try it
+Try it 
+
      stap -p4 -v -k -m simple simple_probe.stp 
+
+
