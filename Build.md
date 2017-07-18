@@ -5,7 +5,7 @@ Build SystemTap
      git clone git://sourceware.org/git/systemtap.git
      # or https://sourceware.org/systemtap/ftp/releases/
      cd systemtap
-     ./configure PKG_CONFIG=/usr/bin/pkg-config ./configure --prefix=<path to install folder>
+     PKG_CONFIG=/usr/bin/pkg-config ./configure --prefix=<path to install folder>
      make
      make install
 
