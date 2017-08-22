@@ -1,4 +1,5 @@
-Build SystemTap
+
+## Ubuntu
 
      sudo apt-get install texinfo gettext elfutils libdw-dev libncurses-dev
      #  add libjson0 libjson0-dev if missing 
@@ -8,6 +9,23 @@ Build SystemTap
      make
      make install
 
+## CentOS
+
+     # Install SCL environment
+    yum -y install rpm-build git  zlib zlib-devel libjpeg libjpeg-devel zlib zlib-devel libjpeg libjpeg-devel wget which tar scl-utils centos-release-scl  
+    # Install GCC toolchain 5.3  
+    yum -y install devtoolset-4-gcc* python27 python27-python-devel.x86_64
+    scl enable devtoolset-4 bash                                                                                  
+
+    source /opt/rh/python27/enable                                                                          
+    # Make sure that python exists 
+    python --version
+    g++ --version
+    git clone https://github.com/larytet/SystemTap.git
+    cd SystemTap
+    PKG_CONFIG=/usr/bin/pkg-config ./configure --prefix=$HOME/systemtap-3.1     
+    make
+    make install
 
 Try it 
 
