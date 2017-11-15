@@ -27,6 +27,18 @@
     make
     make install
 
+# Recent version 
+
+    sudo apt-get install texinfo gettext elfutils libdw-dev libjson0 libjson0-dev libncurses-dev
+    
+    # Get the correct version of elfutils
+    git clone git://sourceware.org/git/elfutils.git
+    
+    git clone git://sourceware.org/git/systemtap.git
+    # or https://sourceware.org/systemtap/ftp/releases/
+    cd systemtap
+    ./configure --with-elfutils=../elfutils  --prefix=/tmp/systemtap-3.2 && make && make install
+
 Try it 
 
      stap -p4 -v -k -m simple simple_probe.stp 
