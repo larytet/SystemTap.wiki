@@ -29,7 +29,8 @@
 
 # Recent version 
 
-    sudo apt-get install texinfo gettext elfutils libdw-dev libjson0 libjson0-dev libncurses-dev autoconf flex zlib-gst zlib1g-dev bison
+    sudo apt-get install texinfo gettext elfutils libdw-dev libjson0 libjson0-dev libncurses-dev automake 
+ autoconf flex zlib-gst zlib1g-dev bison
     
     # Get the correct version of elfutils
     git clone git://sourceware.org/git/elfutils.git
