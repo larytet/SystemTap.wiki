@@ -29,11 +29,11 @@
 
 # Recent version 
 
-    sudo apt-get install texinfo gettext elfutils libdw-dev libjson0 libjson0-dev libncurses-dev
+    sudo apt-get install texinfo gettext elfutils libdw-dev libjson0 libjson0-dev libncurses-dev autoconf flex zlib-gst zlib1g-dev bison
     
     # Get the correct version of elfutils
     git clone git://sourceware.org/git/elfutils.git
-    
+    cd elfutils && autoconf && cd ..
     git clone git://sourceware.org/git/systemtap.git
     # or https://sourceware.org/systemtap/ftp/releases/
     cd systemtap
